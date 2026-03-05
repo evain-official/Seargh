@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Seargh Settings</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-content">
+        <img src="icon.svg" class="header-logo" alt="Seargh">
+        <div class="header-text">
+          <h1>Seargh Settings</h1>
+          <p>Configure your multi-search experience</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>🔧 Active Engines (Max 9)</h2>
+        <p class="desc">Select up to 9 engines. Use 1-9 keys to toggle them in the popup.</p>
+        
+        <div class="stats">
+          <span><strong id="activeCount">0</strong> active</span>
+          <span><strong>9</strong> max</span>
+        </div>
+
+        <div id="enginesGrid" class="engines-grid"></div>
+
+        <div class="actions">
+          <button id="selectAllBtn" class="btn btn-secondary">Select All</button>
+          <button id="deselectAllBtn" class="btn btn-secondary">Deselect All</button>
+          <button id="resetBtn" class="btn btn-outline">Reset Default</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>➕ Custom Engines</h2>
+        <p class="desc">Add your own search engines. Use %s as placeholder for the query.</p>
+
+        <div class="form">
+          <input type="text" id="customName" placeholder="Engine name (e.g., MDN)" maxlength="20">
+          <input type="text" id="customUrl" placeholder="URL with %s (e.g., https://...?q=%s)">
+          <button id="addCustomBtn" class="btn btn-primary">Add Engine</button>
+        </div>
+
+        <div class="examples">
+          <strong>Examples:</strong>
+          <code>MDN: https://developer.mozilla.org/search?q=%s</code>
+          <code>npm: https://npmjs.com/search?q=%s</code>
+        </div>
+
+        <div id="customList" class="custom-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>📜 Search History</h2>
+        <p class="desc">Your search history improves suggestions.</p>
+
+        <div class="stats">
+          <span><strong id="historyCount">0</strong> searches</span>
+          <span><strong id="historySize">0 KB</strong> used</span>
+        </div>
+
+        <button id="clearHistoryBtn" class="btn btn-danger">Clear History</button>
+      </section>
+
+      <section class="card">
+        <h2>⌨️ Keyboard Shortcuts</h2>
+        
+        <div class="shortcuts-grid">
+          <div class="shortcut"><kbd>Ctrl+Space</kbd><span>Open Seargh</span></div>
+          <div class="shortcut"><kbd>1-9</kbd><span>Toggle engines</span></div>
+          <div class="shortcut"><kbd>↑↓</kbd><span>Navigate suggestions</span></div>
+          <div class="shortcut"><kbd>Enter</kbd><span>Search / Select</span></div>
+          <div class="shortcut"><kbd>Esc</kbd><span>Clear / Close</span></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>ℹ️ About Seargh</h2>
+        
+        <div class="about-grid">
+          <div class="about-item">
+            <strong>Version</strong>
+            <span>6.0.0</span>
+          </div>
+          <div class="about-item">
+            <strong>Engines</strong>
+            <span>30+ built-in</span>
+          </div>
+          <div class="about-item">
+            <strong>License</strong>
+            <span>MIT</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="exportBtn" class="btn btn-secondary">Export Settings</button>
+          <button id="importBtn" class="btn btn-secondary">Import Settings</button>
+          <button id="resetAllBtn" class="btn btn-danger">Reset Everything</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast"></div>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Seargh - Multi-Search Pro</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <img src="icon.svg" class="logo" alt="Seargh">
+    <h1 class="title">Seargh</h1>
+  </div>
+  
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search across multiple engines..." autofocus autocomplete="off" spellcheck="false">
+    <div id="suggestions" class="suggestions"></div>
+  </div>
+  
+  <div class="engines-container">
+    <div id="enginesList" class="engines-list"></div>
+    <div class="no-engines-warning" id="noEnginesWarning" style="display:none;">
+      Select at least one engine
+    </div>
+  </div>
+  
+  <div class="footer">
+    <div class="shortcuts-hint">
+      <span>1-9: Toggle</span>
+      <span>↑↓: Navigate</span>
+      <span>⏎: Search</span>
+    </div>
+    <button id="openSettings" class="settings-btn">⚙ Settings</button>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
