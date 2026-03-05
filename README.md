@@ -15,7 +15,7 @@ A lightweight, fast Chrome extension for searching across multiple search engine
 - **Compact Design**: Clean, minimal interface (340x380px)
 
 ### What Makes It Better
-- ⚡ **Fast**: Only 453 lines of code, loads instantly
+- ⚡ **Fast**: Only ~30 lines of code, loads instantly
 - 🎨 **Clean**: No clutter, simple interface
 - 💪 **Reliable**: Well-tested, consistent behavior
 - 🔒 **Private**: Local storage only, no tracking
